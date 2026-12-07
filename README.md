@@ -17,7 +17,7 @@ A console-based **Hospital Management** application written in C++ that simulate
 | **Assigned Project** | P04 — Emergency Triage Priority Queue (Hospital Management) |
 | **Email** | `Pradeeppankaj601@gmail.com` |
 | **GitHub Profile** | [github.com/pradeep1330](https://github.com/pradeep1330) |
-| **Institution** | Arya College of Engineering, Kukas, Jaipur (Affiliated to RTU, Kota) |
+| **Institution** | Arya College of Engineering, Kukas, Jaipur |
 
 ---
 
