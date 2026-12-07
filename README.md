@@ -12,7 +12,7 @@ A console-based **Hospital Management** application written in C++ that simulate
 | **Roll Number** | 25EACCS226 |
 | **Course & Branch** | B.Tech in Computer Science and Engineering (CSE) |
 | **Year & Semester** | 2nd Year — 3rd Semester |
-| **Section & Batch** | Section D (Beta 3) |
+| **Section & Batch** | Section D |
 | **Subject** | Object Oriented Programming Lab (`3CS4-06`) |
 | **Assigned Project** | P04 — Emergency Triage Priority Queue (Hospital Management) |
 | **Email** | `Pradeeppankaj601@gmail.com` |
